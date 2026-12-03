@@ -1,0 +1,97 @@
+:root {
+  --bg:#0b0e13;
+  --bg-2:#0f131a;
+  --surface:#121821;
+  --surface-2:#1a212b;
+  --line:#ffffff12;
+  --line-strong:#ffffff24;
+  --ink:#e9edf3;
+  --ink-soft:#b3bccb;
+  --ink-dim:#7e8899;
+  --ink-faint:#5a6474;
+  --accent:#f0b429;
+  --accent-soft:#f0b4291f;
+  --ok:#4cc9a0;
+  --bad:#e5534b;
+  --warn:#f0b429;
+  --font-sans:-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --font-mono:ui-monospace, "SF Mono", "JetBrains Mono", "Cascadia Code", Consolas, "Liberation Mono", monospace;
+  color-scheme:dark;
+  font:14px/1.5 var(--font-sans);
+  color:var(--ink-soft);
+  background:var(--bg);
+  font-synthesis:none;
+  text-rendering:optimizelegibility;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+html,body {
+  min-height:100%;
+  margin:0;
+}
+
+body {
+  background:radial-gradient(1000px 520px at 12% -8%, #f0b42912, transparent 62%), radial-gradient(760px 420px at 92% 4%, #4cc9a00e, transparent 60%), var(--bg);
+  background-attachment:fixed;
+}
+
+h1,h2,h3 {
+  color:var(--ink);
+}
+
+a {
+  color:var(--accent);
+  text-decoration:none;
+}
+
+button,input,textarea {
+  font-family:inherit;
+}
+
+::selection {
+  color:#fff;
+  background:#f0b42947;
+}
+
+::-webkit-scrollbar {
+  width:10px;
+  height:10px;
+}
+
+::-webkit-scrollbar-track {
+  background:0 0;
+}
+
+::-webkit-scrollbar-thumb {
+  border:2px solid var(--bg);
+  background:#232b36;
+  border-radius:999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background:#303a47;
+}
+
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance:none;
+  margin:0;
+}
+
+input[type=number]::-webkit-inner-spin-button {
+  -webkit-appearance:none;
+  margin:0;
+}
+
+input[type=number] {
+  appearance:textfield;
+}
+
+:focus-visible {
+  outline-offset:2px;
+  outline:2px solid #f0b4298c;
+}
